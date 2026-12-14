@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224" />
+      <stop offset="100%" stop-color="#17203d" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="55%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#fb7185" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2" />
+  <!-- Inclined plane triangle -->
+  <path d="M12 50 L49 24 L49 50 Z" fill="rgba(34,211,238,0.16)" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round" />
+  <!-- Sliding block on ramp -->
+  <g transform="translate(27,31) rotate(-35.1)">
+    <rect x="-7" y="-5" width="14" height="10" rx="2.5" fill="#22d3ee" stroke="#f8fafc" stroke-width="1.5" />
+  </g>
+  <!-- Pulley at top corner -->
+  <circle cx="51" cy="21" r="4.5" fill="#0b1224" stroke="#c084fc" stroke-width="2.2" />
+  <circle cx="51" cy="21" r="1.4" fill="#fb7185" />
+</svg>
